@@ -23,9 +23,9 @@ NeuroFence is a prompt security detection tool that identifies malicious prompts
 - API Support
 - Testing Module
 
-## Detection & Fuzzing
+## Day 1 Detection & Fuzzing
 
-Assigned Member: Dhruti
+
 
 This module is responsible for:
 
