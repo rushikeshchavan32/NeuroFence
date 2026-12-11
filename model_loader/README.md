@@ -1,6 +1,6 @@
 # AI Forensics & Model Sandbox
 
-Assigned Member: Tanvi
+
 
 This module is responsible for:
 - Loading Hugging Face models
