@@ -1,4 +1,4 @@
-# NeuroFence - Model Loader Module
+# 🛡 NeuroFence - Model Loader Module
 
 The `ModelLoader` module in NeuroFence provides a secure, robust pipeline for verifying, analyzing, and staging Large Language Models (LLMs) before execution. It ensures model files are valid, uncorrupted, safely sharded, and fit within available GPU/CPU memory bounds.
 
