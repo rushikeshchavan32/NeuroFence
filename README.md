@@ -4,7 +4,6 @@ The ModelLoader module in NeuroFence provides a secure, robust pipeline for veri
 
 # Key Features
 1.Model Compatibility Analysis
-
 Validates structure and critical configuration keys (hidden_size, num_hidden_layers, vocab_size).
 Estimates model parameter counts dynamically based on model architecture dimensions.
 Memory Projection Calculations
